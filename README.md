@@ -15,17 +15,17 @@
 
 ---
 
-## 🚀 Profil
+##  Profil
 
-*   **Founder & Owner:** PT YoBase Digital Hub & YoBasePay
+*   **Founder & Owner:** YoBase Digital Hub & YoBasePay
 *   **Pendidikan:** Teknik Elektronika dan Informatika, Politeknik Piksi Ganesha Indonesia (PPGI)
-*   **Keahlian Utama:** Full-Stack Web Development (PHP Native, Tailwind CSS, MySQL) & FinTech (API Wrapper, QRIS)
+*   **Keahlian Utama:** Web Development (PHP Native, Tailwind CSS, MySQL) & FinTech (API Wrapper, QRIS)
 *   **Spesialisasi:** Internet of Things (IoT) dengan ESP32 & Arduino
 *   **Lokasi:** Kebumen, Jawa Tengah, Indonesia
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 Berikut adalah teknologi dan perangkat lunak yang saya gunakan dalam pengembangan proyek:
 
@@ -35,7 +35,7 @@ Berikut adalah teknologi dan perangkat lunak yang saya gunakan dalam pengembanga
 
 ---
 
-## 📊 Statistik GitHub
+##  Statistik GitHub
 
 (Statistik ini menggunakan tema 'tokyonight' yang selaras dengan nuansa *hacker*)
 
@@ -50,7 +50,7 @@ Berikut adalah teknologi dan perangkat lunak yang saya gunakan dalam pengembanga
 
 ---
 
-## 📫 Kontak & Support
+##  Kontak & Support
 
 Silakan hubungi saya melalui platform berikut untuk kolaborasi atau diskusi teknis:
 
