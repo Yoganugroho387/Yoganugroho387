@@ -35,20 +35,8 @@ Berikut adalah teknologi dan perangkat lunak yang saya gunakan dalam pengembanga
 
 ---
 
-##  Statistik GitHub
 
-(Statistik ini menggunakan tema 'tokyonight' yang selaras dengan nuansa *hacker*)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yoganugroho387&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F5A0&icon_color=00F5A0" alt="Yoga Nugroho's GitHub Stats" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Yoganugroho387&theme=tokyonight&hide_border=true&background=0d1117&ring=00F5A0&fire=00F5A0" alt="Yoga Nugroho's GitHub Streak" height="165">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yoganugroho387&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F5A0" alt="Most Used Languages" />
-</p>
-
----
 
 ##  Kontak & Support
 
@@ -60,12 +48,3 @@ Silakan hubungi saya melalui platform berikut untuk kolaborasi atau diskusi tekn
 ---
 
 
-<p align="center">
-<code style="color: #00F5A0; font-family: 'Courier New', Courier, monospace;">
-[SYSTEM_ACCESS_GRANTED]<br>
-ROOT@YOGANUGROHO:~# copyright --owner="Yoga Nugroho" --year=2026<br>
-[!] Status: ALL_RIGHTS_RESERVED<br>
-[!] Origin: yoganugroho.dev<br>
-[!] Node_Status: SECURE_CONNECTION_ESTABLISHED<br>
-</code>
-</p>
