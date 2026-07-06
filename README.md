@@ -61,10 +61,11 @@ Silakan hubungi saya melalui platform berikut untuk kolaborasi atau diskusi tekn
 
 
 <p align="center">
-<code>
+<code style="color: #00F5A0; font-family: 'Courier New', Courier, monospace;">
 [SYSTEM_ACCESS_GRANTED]<br>
-© 2026 PT YoBase Digital Hub / Yoga Nugroho. All rights reserved.<br>
-HOSTED_AT: yoganugroho.dev //<br>
-SECURE_NODE: [ONLINE] //<br>
+ROOT@YOGANUGROHO:~# copyright --owner="Yoga Nugroho" --year=2026<br>
+[!] Status: ALL_RIGHTS_RESERVED<br>
+[!] Origin: yoganugroho.dev<br>
+[!] Node_Status: SECURE_CONNECTION_ESTABLISHED<br>
 </code>
 </p>
