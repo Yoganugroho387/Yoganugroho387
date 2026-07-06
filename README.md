@@ -2,7 +2,7 @@
 
 <!-- Teks Berjalan (Warna Hijau Neon) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Founder+of+YoBase;Full-Stack+Developer+%26+FinTech;IoT+(ESP32+%26+Arduino)+Enthusiast;Student+at+PPGI" alt="Yoga Nugroho" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Founder+of+YoBase;Developer+%26+FinTech;IoT+(ESP32+%26+Arduino)+Enthusiast;Student+at+PPGI" alt="Yoga Nugroho" />
 </p>
 
 <!-- Tombol Kontak Berwarna -->
@@ -59,13 +59,12 @@ Silakan hubungi saya melalui platform berikut untuk kolaborasi atau diskusi tekn
 
 ---
 
-<!-- Footer Bergaya Hacker (Hijau Neon) -->
+
 <p align="center">
 <code>
 [SYSTEM_ACCESS_GRANTED]<br>
 © 2026 PT YoBase Digital Hub / Yoga Nugroho. All rights reserved.<br>
-// HOSTED_AT: yoganugroho.dev //<br>
-// SECURE_NODE: [ONLINE] //<br>
-// TIMESTAMP: 2026.07.06 :: 23:55:00 WIB //
+HOSTED_AT: yoganugroho.dev //<br>
+SECURE_NODE: [ONLINE] //<br>
 </code>
 </p>
