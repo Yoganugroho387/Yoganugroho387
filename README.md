@@ -1,9 +1,6 @@
 <h1 align="center">Yoga Nugroho</h1>
 
-<!-- Teks Berjalan (Warna Hijau Neon) -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Founder+of+YoBase;Developer+%26+FinTech;IoT+(ESP32+%26+Arduino)+Enthusiast;Student+at+PPGI" alt="Yoga Nugroho" />
-</p>
+
 
 <!-- Tombol Kontak Berwarna -->
 <p align="center">
