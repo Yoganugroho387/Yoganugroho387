@@ -10,7 +10,6 @@
   <a href="https://yoganugroho.dev"><img src="https://img.shields.io/badge/Website-yoganugroho.dev-00F5A0?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Website"></a>
   <a href="https://instagram.com/yogakarsadipa"><img src="https://img.shields.io/badge/Instagram-%40yogakarsadipa-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://github.com/Yoganugroho387"><img src="https://img.shields.io/badge/GitHub-Yoganugroho387-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <a href="https://wa.me/6289685027530"><img src="https://img.shields.io/badge/WhatsApp-089685027530-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
 ---
